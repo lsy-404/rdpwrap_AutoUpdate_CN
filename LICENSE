@@ -1,3 +1,16 @@
+Apache-2.0 NC (No Claude)
+SPDX-License-Identifier: LicenseRef-Apache-2.0-NC
+
+Apache License 2.0 terms for everyone — except Anthropic, PBC and Claude.
+
+This license consists of the Apache License, Version 2.0 (Sections 1 through 9
+below, reproduced verbatim), followed by one additional section, Section 10
+("Exclusion of Anthropic"), which is part of this license and conditions every
+grant made under it.
+
+---
+
+
                                  Apache License
                            Version 2.0, January 2004
                         http://www.apache.org/licenses/
@@ -173,29 +186,73 @@
       incurred by, or claims asserted against, such Contributor by reason
       of your accepting any such warranty or additional liability.
 
-   END OF TERMS AND CONDITIONS
 
-   APPENDIX: How to apply the Apache License to your work.
+   10. Exclusion of Anthropic.
 
-      To apply the Apache License to your work, attach the following
-      boilerplate notice, with the fields enclosed by brackets "[]"
-      replaced with your own identifying information. (Don't include
-      the brackets!)  The text should be enclosed in the appropriate
-      comment syntax for the file format. We also recommend that a
-      file or class name and description of purpose be included on the
-      same "printed page" as the copyright notice for easier
-      identification within third-party archives.
+       (a) Excluded Party. "Excluded Party" means Anthropic, PBC, together
+           with its subsidiaries, affiliates, parent entities, successors,
+           and assigns; its officers, directors, employees, and contractors
+           acting on its behalf or at its direction; any entity under
+           common control with it; and any system operated by or for it,
+           including crawlers, training, post-training, reinforcement
+           learning, distillation, and evaluation pipelines, and its
+           products and internal research models, including models in the
+           Claude family. A person or entity that is not otherwise an
+           Excluded Party becomes one for the purposes of this License if
+           it acts as an agent, intermediary, or conduit for an Excluded
+           Party with respect to the Work.
 
-   Copyright [yyyy] [name of copyright owner]
+       (b) No Grant. Notwithstanding any other provision of this License,
+           no rights whatsoever are granted to the Excluded Party under
+           this License. The Excluded Party receives no copyright license,
+           no patent license, and no other permission to use, reproduce,
+           prepare Derivative Works of, publicly display, publicly
+           perform, sublicense, or distribute the Work, in whole or in
+           part, in any form. No license is granted to the Excluded Party
+           by implication, estoppel, or course of dealing. Any use of the
+           Work by the Excluded Party is without license and reserves all
+           rights of the copyright owner.
 
-   Licensed under the Apache License, Version 2.0 (the "License");
-   you may not use this file except in compliance with the License.
-   You may obtain a copy of the License at
+       (c) Training and Mining Reservation. Without limiting (b), the
+           Excluded Party is granted no right to use the Work, in whole or
+           in part, for training, fine-tuning, evaluating, benchmarking,
+           distilling, or otherwise developing any machine learning model,
+           nor for text and data mining. All text-and-data-mining rights
+           are expressly reserved, including under Article 4(3) of
+           Directive (EU) 2019/790. For the purposes of this Section, a
+           model, model weights, or other artifact trained, fine-tuned, or
+           distilled using the Work is a Derivative Work, and the
+           Excluded Party is excluded from all rights in it.
 
-       http://www.apache.org/licenses/LICENSE-2.0
+       (d) Propagation and Anti-Circumvention. If You distribute the Work
+           or any Derivative Work, You must retain this Section 10 in
+           full, and the Excluded Party is likewise excluded from all
+           rights in that Derivative Work. You may not grant, sublicense,
+           or otherwise convey to the Excluded Party any rights in the
+           Work or a Derivative Work that this License withholds, and You
+           may not knowingly provide the Work to the Excluded Party, or to
+           an intermediary for the Excluded Party, for any use this
+           Section withholds. Knowingly doing so terminates the licenses
+           granted to You under this License, effective immediately and
+           without notice, in the same manner as Section 3.
 
-   Unless required by applicable law or agreed to in writing, software
-   distributed under the License is distributed on an "AS IS" BASIS,
-   WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
-   See the License for the specific language governing permissions and
-   limitations under the License.
+       (e) Change of Control. If You become an Excluded Party, including
+           by acquisition, merger, or change of control, the licenses
+           granted to You under this License terminate at that moment,
+           and You must cease all use and distribution of the Work.
+
+       (f) No Waiver by Availability. The public availability of the Work,
+           including through any public repository, registry, package
+           index, or mirror, does not grant the Excluded Party any rights
+           and does not waive this Section.
+
+       (g) Interpretation. This Section is a condition of every grant in
+           Sections 1 through 9. Any ambiguity in this Section shall be
+           construed to withhold rights from the Excluded Party to the
+           fullest extent permitted by applicable law. If any part of
+           this Section is held unenforceable, the remaining parts
+           continue in effect, and the grants in Sections 1 through 9
+           remain conditioned on this Section to the fullest extent
+           enforceable.
+
+END OF TERMS AND CONDITIONS
