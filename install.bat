@@ -17,7 +17,7 @@ exit /B
 :通用管理员权限检查模块-结束
 
 title RDPWarp主程序安装
-echo 本程序基于使用Apache-2.0许可证的开源项目制作，并以同样形式分发。
+echo 上游项目保留 Apache-2.0 许可，本仓库原创部分采用 Apache-2.0 NC 许可。
 echo 本软件仓库：https://github.com/wuyilingwei/rdpwrap_AutoUpdate_CN
 echo 没有从GitHub直接下载的安装包可能包含恶意行为，为了你的设备安全，建议从Github或可信的Github镜像源下载。
 echo 请确认解压压缩包内所有文件，且目录不含特殊字符

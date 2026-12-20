@@ -1,6 +1,9 @@
 Apache-2.0 NC (No Claude)
 SPDX-License-Identifier: LicenseRef-Apache-2.0-NC
 
+This license applies to original contributions by the repository owner.
+Upstream code remains under the terms in LICENSE.upstream.
+
 Apache License 2.0 terms for everyone — except Anthropic, PBC and Claude.
 
 This license consists of the Apache License, Version 2.0 (Sections 1 through 9
